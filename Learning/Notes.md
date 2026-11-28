@@ -152,4 +152,4 @@ fprintf(AD, "%d\n", idade);
 fclose(AD);
 ...
 
-
+I used w to create a new file named AD.x that stores my name and age in this case. 
