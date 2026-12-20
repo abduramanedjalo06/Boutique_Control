@@ -157,4 +157,26 @@ I used w to create a new file named AD.x that stores my name and age in this cas
 ## my learning 
 
 Over the past few days, I’ve been learning about struct which I’ve just realized allows you to organize a block of code under a single variable name, without needing to declare types like  int, char, float, double, or  long...
+EX: 
+
+   #include <stdio.h>
+   struct student{
+        char name[50];
+        int age;
+        };
+   int main(void)
+   {
+      struct student student;
+      struct student *a = &student;
+
+      printf("name: ");
+      fgets(a-> name, sizeof(a-> name), stdin);
+
+      printf("age: ");
+      scanf("%d", &student.age);
+
+      printf("MY NAME IS %s I'M %d YEAR OLD\n", a-> name, student.age);
+    return 0;
+    
+    }
 
