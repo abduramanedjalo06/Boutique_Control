@@ -153,3 +153,8 @@ fclose(AD);
 ...
 
 I used w to create a new file named AD.x that stores my name and age in this case. 
+
+## my learning 
+
+Over the past few days, I’ve been learning about struct which I’ve just realized allows you to organize a block of code under a single variable name, without needing to declare types like  int, char, float, double, or  long...
+
