@@ -184,3 +184,7 @@ EX:
     
 that's just a program with struct,  it will be output: MY NAME IS ABDURAMANE DJALÓ and I'm 20 year old
 
+
+## my learning about fgets 
+
+Now that I better understand how fgets works it can read an entire name including spaces, whereas scanf  stops as soon as it encounters a space, I see the difference. With scanf  if I entered my name "Abduramane Djalo," only "Abduramane" would be captured, and "Djalo" would be cut off. Before I learned about  fgets, I used to use an underscore, like "Abduramane_Djalo" so that scanf could read my full name.
