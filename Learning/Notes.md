@@ -171,7 +171,7 @@ EX:
 
       printf("name: ");
       fgets(a-> name, sizeof(a-> name), stdin);
-
+      
       printf("age: ");
       scanf("%d", &student.age);
 
@@ -179,4 +179,8 @@ EX:
     return 0;
     
     }
+
+  
+    
+that's just a program with struct,  it will be output: MY NAME IS ABDURAMANE DJALÓ and I'm 20 year old
 
