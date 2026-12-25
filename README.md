@@ -23,3 +23,7 @@ The calculation is:
 **Sales:** cash from the day's sales.
 **Expenses:** money taken from the boutique, such as loans and payments to suppliers.
 **Final Balance:** the final amount after the day's sales and expenses.
+
+#My learning story 
+
+I spent some time noting everything I learned about programming a long time ago and created a folder for it. 
